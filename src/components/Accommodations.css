@@ -1,0 +1,154 @@
+.accommodation-section {
+  background-color: var(--bg-primary);
+}
+
+.header-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .header-flex {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+}
+
+.view-all-btn {
+  white-space: nowrap;
+}
+
+/* Accommodation Cards */
+.accommodation-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .accommodation-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.housing-card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.housing-card:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.housing-image-wrapper {
+  position: relative;
+  height: 200px;
+}
+
+.verified-badge-light {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: white;
+  color: var(--bg-dark-navy);
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.badge-icon {
+  color: #10B981;
+}
+
+.housing-content {
+  padding: 20px;
+}
+
+.housing-meta {
+  margin-bottom: 16px;
+}
+
+.housing-title {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  font-family: var(--font-body); /* Using sans-serif for card titles */
+}
+
+.housing-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.housing-price {
+  margin-bottom: 16px;
+}
+
+.housing-price strong {
+  font-size: 1.1rem;
+  color: var(--bg-dark-navy);
+}
+
+.housing-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+}
+
+/* Help Banner */
+.mt-5 {
+  margin-top: 40px;
+}
+
+.help-banner {
+  background-color: var(--bg-dark-navy);
+  border-radius: 8px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .help-banner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    padding: 40px;
+  }
+}
+
+.help-content h3 {
+  color: white;
+  margin-bottom: 8px;
+  font-family: var(--font-body);
+}
+
+.help-content p {
+  color: #CBD5E1;
+  font-size: 0.95rem;
+  margin: 0;
+}
