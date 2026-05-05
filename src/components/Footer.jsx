@@ -33,7 +33,6 @@ const Footer = () => {
               <h4 className="footer-title-light">Company</h4>
               <a href="#about" className="footer-link-light">About Us</a>
               <a href="#process" className="footer-link-light">How It Works</a>
-              <a href="#pricing" className="footer-link-light">Pricing</a>
               <a href="#contact" className="footer-link-light">Contact</a>
             </div>
 

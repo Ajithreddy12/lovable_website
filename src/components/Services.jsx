@@ -56,7 +56,7 @@ const Services = () => {
       </div>
 
       {/* Safety is Our Promise Banner */}
-      <div className="safety-banner">
+      <div className="safety-banner" id="safety">
         <div className="container">
           <div className="safety-banner-content">
             <h2 className="safety-title">Safety is Our Promise</h2>

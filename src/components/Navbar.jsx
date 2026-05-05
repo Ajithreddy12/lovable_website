@@ -56,6 +56,7 @@ const Navbar = () => {
           <a href="#accommodation" className="mobile-link" onClick={() => setIsMobileMenuOpen(false)}>Safe Accommodation</a>
           <a href="#safety" className="mobile-link" onClick={() => setIsMobileMenuOpen(false)}>Safety Support</a>
           <a href="#process" className="mobile-link" onClick={() => setIsMobileMenuOpen(false)}>How it Works</a>
+          <a href="#about" className="mobile-link" onClick={() => setIsMobileMenuOpen(false)}>About Us</a>
           <a href="#contact" className="btn-primary mobile-btn" onClick={() => setIsMobileMenuOpen(false)}>Get Assistance</a>
         </div>
       )}
