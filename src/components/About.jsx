@@ -13,7 +13,7 @@ const About = () => {
               className="about-img img-cover" 
             />
             <div className="about-experience-badge">
-              <span className="badge-number">10+</span>
+              <span className="badge-number">2+</span>
               <span className="badge-text">Years of<br/>Excellence</span>
             </div>
           </div>
